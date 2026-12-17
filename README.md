@@ -1,4 +1,6 @@
-# ⌨️ Typing Speed Test
+# Typing Speed Test
+
+Project link: https://typing-speed-test-alpha-tan.vercel.app/
 
 ## Description
 
