@@ -1,0 +1,60 @@
+@font-face {
+  font-family: 'Sora';
+  src: url('../assets/fonts/Sora/Sora-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat Cyrillic';
+  src: url('../assets/fonts/Montserrat/Montserrat-Cyrillic.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+:root {
+  --icon-trophy: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='21' height='18' fill='none' viewBox='0 0 21 18'%3E%3Cpath fill='%23f4dc73' d='M19.406 2.25c.457 0 .844.387.844.844v1.969c0 1.265-.809 2.566-2.18 3.55-1.125.809-2.46 1.301-3.867 1.477-1.125 1.828-2.39 2.566-2.39 2.566v2.531H13.5c1.23 0 2.25.739 2.25 1.97v.421c0 .246-.21.422-.422.422H4.922a.406.406 0 0 1-.422-.422v-.422c0-1.23.984-1.968 2.25-1.968h1.688v-2.532s-1.301-.738-2.426-2.566c-1.407-.176-2.742-.668-3.867-1.477C.773 7.63 0 6.328 0 5.063v-1.97c0-.456.352-.843.844-.843H4.5V.844C4.5.387 4.852 0 5.344 0h9.562c.457 0 .844.387.844.844V2.25zM3.48 6.785c.422.317.915.563 1.477.774A12.7 12.7 0 0 1 4.5 4.5H2.25v.563c0 .421.352 1.125 1.23 1.722M18 5.062V4.5h-2.285a12.7 12.7 0 0 1-.457 3.059c.562-.211 1.055-.457 1.476-.774C17.367 6.363 18 5.66 18 5.062'/%3E%3C/svg%3E");
+  --icon-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='6' fill='none' viewBox='0 0 11 6'%3E%3Cpath fill='%23fff' d='M4.742 5.836.117 1.242c-.156-.125-.156-.375 0-.531L.742.117a.36.36 0 0 1 .531 0l3.75 3.688L8.743.117c.155-.156.405-.156.53 0l.625.594c.157.156.157.406 0 .531L5.273 5.836a.36.36 0 0 1-.53 0'/%3E%3C/svg%3E");
+  --icon-restart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' viewBox='0 0 20 20'%3E%3Cpath fill='%23fff' d='M1.563 1.281h.949c.246 0 .422.211.422.457l-.07 3.446a8.6 8.6 0 0 1 7.277-3.868c4.816 0 8.718 3.938 8.718 8.72-.035 4.816-3.937 8.683-8.718 8.683a8.86 8.86 0 0 1-5.871-2.215.446.446 0 0 1 0-.633l.703-.703c.14-.14.386-.14.562 0 1.23 1.09 2.813 1.723 4.606 1.723A6.88 6.88 0 0 0 17.03 10c0-3.797-3.093-6.89-6.89-6.89-2.813 0-5.203 1.687-6.293 4.078l4.43-.106c.245 0 .456.176.456.422v.95c0 .245-.21.421-.421.421h-6.75a.406.406 0 0 1-.422-.422v-6.75c0-.21.175-.422.422-.422'/%3E%3C/svg%3E");
+  --icon-party: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cpath stroke='%23f4dc73' stroke-linecap='round' stroke-linejoin='round' stroke-width='5' d='M29.579 58.003c2.938 2.744 11.607-1.77 19.365-10.08 7.755-8.309 11.663-17.267 8.725-20.01s-11.611 1.77-19.366 10.08c-7.758 8.309-11.663 17.267-8.724 20.01' clip-rule='evenodd'/%3E%3Cpath stroke='%23f4dc73' stroke-linecap='round' stroke-linejoin='round' stroke-width='5' d='M10.696 22.917h.078m8.927 34.19h.078M58.176 28.568l11.712 36.778c.545 1.719-1.019 3.367-2.767 2.91l-36.444-9.591'/%3E%3Cpath stroke='%23f4dc73' stroke-linecap='round' stroke-linejoin='round' stroke-width='5' d='M51.21 64.064c2.414-1.739 4.924-3.99 7.337-6.561 2.54-2.738 4.664-5.537 6.273-8.141M21.49 46.937S15.32 46.46 10 52.207'/%3E%3Cpath stroke='%23f4dc73' stroke-linecap='round' stroke-linejoin='round' stroke-width='5' d='M31.908 19.9a3.952 3.952 0 1 1-7.904.004 3.952 3.952 0 0 1 7.904-.003' clip-rule='evenodd'/%3E%3Cpath stroke='%23f4dc73' stroke-linecap='round' stroke-linejoin='round' stroke-width='5' d='M42.438 42.269s-10.82-11.163-27.392-6.444M46.17 11.667s-6.266 8.578.674 18.892'/%3E%3C/svg%3E");
+}
+
+:root {
+  --blue-600: hsl(214, 100%, 55%);
+  --blue-400: hsl(210, 100%, 65%);
+
+  color-scheme: dark;
+  --bg: hsl(0, 0%, 7%);
+  --surface: hsl(0, 0%, 15%);
+  --surface-hover: hsl(240, 3%, 22%);
+  --line: hsl(0, 0%, 23%);
+  --border: hsl(240, 3%, 46%);
+  --muted: hsl(240, 1%, 59%);
+  --text: hsl(0, 0%, 100%);
+  --cursor: hsl(0, 0%, 30%);
+  --accent: var(--blue-400);
+  --primary: var(--blue-600);
+  --primary-hover: var(--blue-400);
+  --red: hsl(354, 63%, 57%);
+  --green: hsl(140, 63%, 57%);
+  --yellow: hsl(49, 85%, 70%);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: hsl(240, 7%, 97%);
+  --surface: hsl(240, 6%, 90%);
+  --surface-hover: hsl(240, 5%, 84%);
+  --line: hsl(240, 5%, 84%);
+  --border: hsl(240, 3%, 52%);
+  --muted: hsl(240, 3%, 40%);
+  --text: hsl(0, 0%, 7%);
+  --cursor: hsl(240, 5%, 80%);
+  --accent: hsl(214, 100%, 42%);
+  --primary: hsl(214, 100%, 45%);
+  --primary-hover: hsl(214, 100%, 37%);
+  --red: hsl(354, 63%, 43%);
+  --green: hsl(140, 75%, 26%);
+  --yellow: hsl(38, 95%, 29%);
+}
