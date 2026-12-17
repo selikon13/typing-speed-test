@@ -9,7 +9,7 @@ A responsive typing speed test in English and Russian, built with plain HTML, CS
 ## Features
 
 1. **Two modes**: a 60-second countdown, or the whole passage with no time limit
-2. **Three difficulty levels** with 10 passages each, in both languages
+2. **Three difficulty levels** with 30 passages each, in both languages. A passage doesn't repeat until you have seen all the others
 3. **Live stats**: speed, accuracy and time update while you type
 4. **Visual feedback**: correct characters are green, mistakes are red and underlined, and the current character is highlighted
 5. **Separate personal bests** for every combination of text language, difficulty and mode

@@ -27,3 +27,5 @@ const t = (key) => I18N[settings.lang][key];
 
 const currentBestKey = () => `best:${settings.textLang}:${settings.difficulty}:${settings.mode}`;
 const readBest = (key) => Number(store.get(key)) || 0;
+
+const readSeen = (key) => (store.get(key) || '').split(',').filter(Boolean).map(Number).filter(Number.isInteger);

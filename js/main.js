@@ -33,8 +33,18 @@ function setState(next) {
 }
 
 function pickPassage() {
-  const list = PASSAGES[settings.textLang][settings.difficulty].filter((text) => text !== passage);
-  return list[Math.floor(Math.random() * list.length)];
+  const list = PASSAGES[settings.textLang][settings.difficulty];
+  const key = `seen:${settings.textLang}:${settings.difficulty}`;
+  const seen = readSeen(key).filter((index) => index < list.length);
+  let fresh = [...list.keys()].filter((index) => !seen.includes(index));
+  if (!fresh.length) {
+    const last = seen.at(-1);
+    seen.length = 0;
+    fresh = [...list.keys()].filter((index) => index !== last);
+  }
+  const next = fresh[Math.floor(Math.random() * fresh.length)];
+  store.set(key, [...seen, next].join(','));
+  return list[next];
 }
 
 function newTest(nextState) {
